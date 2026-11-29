@@ -8,3 +8,7 @@ The Best Visuals Client
 1.21.11 We Use A .exe as our launcher
 
 Join My Disocrd discord.gg/mrhdog
+
+This is in beta and will be out soon
+
+## Enjoy 

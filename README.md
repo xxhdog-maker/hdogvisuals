@@ -6,3 +6,5 @@ The Best Visuals Client
 ### Closed Source
 
 1.21.11 We Use A .exe as our launcher
+
+Join My Disocrd discord.gg/mrhdog
